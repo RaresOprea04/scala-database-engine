@@ -1,0 +1,19 @@
+# Compiled classes and build artifacts
+target/
+project/target/
+project/project/
+out/
+
+# sbt specific
+.bsp/
+.bloop/
+.metals/
+
+# IDE specific (IntelliJ)
+.idea/
+*.iml
+*.iws
+
+# Logs and OS files
+*.log
+.DS_Store
